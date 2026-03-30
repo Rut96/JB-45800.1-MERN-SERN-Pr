@@ -1,0 +1,101 @@
+.MoviesPage {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+/* Filter Bar */
+.FilterBar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+    padding: 16px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    flex-wrap: wrap;
+}
+
+.FilterBar input,
+.FilterBar select {
+    flex: 1;
+    min-width: 160px;
+    padding: 10px 16px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.FilterBar input::placeholder {
+    color: var(--text-muted);
+}
+
+.FilterBar input:focus,
+.FilterBar select:focus {
+    border-color: var(--accent);
+}
+
+.FilterBar select {
+    flex: 0 1 180px;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%238892b0' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 32px;
+}
+
+.FilterBar select option {
+    background: var(--bg-surface);
+    color: var(--text-primary);
+}
+
+.FilterBar button {
+    padding: 10px 24px;
+    background: transparent;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.FilterBar button:hover {
+    background: var(--accent);
+    color: var(--bg-primary);
+}
+
+/* Add Movie button */
+.btn-add {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 10px 24px;
+    background: var(--accent);
+    color: var(--bg-primary);
+    border: none;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.btn-add:hover {
+    opacity: 0.85;
+}
+
+/* Movies Grid */
+.Movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+}

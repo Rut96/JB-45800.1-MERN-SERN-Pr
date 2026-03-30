@@ -1,0 +1,57 @@
+/* ===== Movies Page Layout ===== */
+
+.Movies {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- Filter Bar (top) --- */
+
+.movies-filters {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+}
+
+.filters-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-right: 8px;
+    white-space: nowrap;
+}
+
+.movies-filters input[type="text"] {
+    flex: 1;
+    min-width: 180px;
+    max-width: 360px;
+}
+
+.movies-filters select {
+    min-width: 160px;
+}
+
+.movies-filters button {
+    padding: 0.5rem 1.6rem;
+    white-space: nowrap;
+}
+
+/* --- Movies Grid --- */
+
+.movies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+}

@@ -1,0 +1,165 @@
+/* ===== UpdateMovie — Form Card ===== */
+
+.UpdateMovie {
+    padding: 40px 20px;
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+.UpdateMovie form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 40px 36px;
+    box-shadow:
+        0 8px 40px rgba(0, 0, 0, 0.5),
+        0 2px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+/* Accent shimmer on top */
+.UpdateMovie form::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    border-radius: 18px 18px 0 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--accent) 30%,
+        var(--accent-hover) 50%,
+        var(--accent) 70%,
+        transparent
+    );
+}
+
+/* --- Heading --- */
+
+.UpdateMovie h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* --- Labels --- */
+
+.UpdateMovie label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+    margin-top: 14px;
+    margin-bottom: 4px;
+}
+
+/* --- Inputs & Textarea --- */
+
+.UpdateMovie input[type="text"],
+.UpdateMovie input[type="number"],
+.UpdateMovie textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 0.92rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-primary);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.UpdateMovie input[type="text"]:focus,
+.UpdateMovie input[type="number"]:focus,
+.UpdateMovie textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+    outline: none;
+}
+
+.UpdateMovie textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* --- File Input --- */
+
+.UpdateMovie input[type="file"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 0.88rem;
+    background: var(--bg-secondary);
+    border: 2px dashed var(--border);
+    border-radius: 10px;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.UpdateMovie input[type="file"]:hover {
+    border-color: var(--accent);
+    background: rgba(59, 130, 246, 0.04);
+}
+
+.UpdateMovie input[type="file"]::file-selector-button {
+    padding: 6px 16px;
+    margin-right: 12px;
+    border: none;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.UpdateMovie input[type="file"]::file-selector-button:hover {
+    background: var(--accent-hover);
+}
+
+/* --- Submit Button --- */
+
+.UpdateMovie button[type="submit"] {
+    margin-top: 28px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+
+.UpdateMovie button[type="submit"]:hover {
+    background: var(--accent-hover);
+    box-shadow: 0 4px 20px rgba(59, 130, 246, 0.3);
+}
+
+.UpdateMovie button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* --- Responsive --- */
+
+@media (max-width: 600px) {
+    .UpdateMovie form {
+        padding: 28px 20px;
+    }
+
+    .UpdateMovie h2 {
+        font-size: 1.3rem;
+    }
+}

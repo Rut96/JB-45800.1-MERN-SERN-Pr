@@ -1,0 +1,92 @@
+[
+    {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "genre": "Drama",
+        "director": "Frank Darabont",
+        "rating": 9.3,
+        "description": "A banker convicted of uxoricide forms a friendship over a quarter century with a hardened convict, while maintaining his innocence and trying to remain hopeful through simple compassion.",
+        "imageName": "TheShawshankRedemption.webp"
+    },
+    {
+        "title": "The Godfather",
+        "year": 1972,
+        "genre": "Crime",
+        "director": "Francis Ford Coppola",
+        "rating": 9.2,
+        "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son.",
+        "imageName": "TheGodfather.webp"
+    },
+    {
+        "title": "The Dark Knight",
+        "year": 2008,
+        "genre": "Action",
+        "director": "Christopher Nolan",
+        "rating": 9.0,
+        "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+        "imageName": "TheDarkKnight.jpg"
+    },
+    {
+        "title": "Inception",
+        "year": 2010,
+        "genre": "Sci-Fi",
+        "director": "Christopher Nolan",
+        "rating": 8.8,
+        "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+        "imageName": "Inception.jpg"
+    },
+    {
+        "title": "Pulp Fiction",
+        "year": 1994,
+        "genre": "Crime",
+        "director": "Quentin Tarantino",
+        "rating": 8.9,
+        "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+        "imageName": "PulpFiction.jpg"
+    },
+    {
+        "title": "Forrest Gump",
+        "year": 1994,
+        "genre": "Drama",
+        "director": "Robert Zemeckis",
+        "rating": 8.8,
+        "description": "The history of the United States from the 1950s to the 70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+        "imageName": "ForrestGump.jpg"
+    },
+    {
+        "title": "The Matrix",
+        "year": 1999,
+        "genre": "Sci-Fi",
+        "director": "Lana Wachowski",
+        "rating": 8.7,
+        "description": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth -- the life he knows is the elaborate deception of an evil cyber-intelligence.",
+        "imageName": "TheMatrix.png"
+    },
+    {
+        "title": "Interstellar",
+        "year": 2014,
+        "genre": "Sci-Fi",
+        "director": "Christopher Nolan",
+        "rating": 8.7,
+        "description": "When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.",
+        "imageName": "Interstellar.jpg"
+    },
+    {
+        "title": "Gladiator",
+        "year": 2000,
+        "genre": "Action",
+        "director": "Ridley Scott",
+        "rating": 8.5,
+        "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+        "imageName": "Gladiator.png"
+    },
+    {
+        "title": "The Lion King",
+        "year": 1994,
+        "genre": "Animation",
+        "director": "Roger Allers",
+        "rating": 8.5,
+        "description": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+        "imageName": "TheLionKing2.jpeg"
+    }
+]

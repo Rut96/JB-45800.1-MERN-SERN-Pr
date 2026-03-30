@@ -1,0 +1,23 @@
+[
+    {
+        "firstName": "Admin",
+        "lastName": "User",
+        "email": "admin@test.com",
+        "password": "7d82a89fd85352178e5b7393e46fe30aa4a953f694a0b8701bd8c4870b7c155610ee720c9fe339e22857d7a989adf0663e20ad91c2758d74639e55367b770790",
+        "roleId": 1
+    },
+    {
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "user@test.com",
+        "password": "7d82a89fd85352178e5b7393e46fe30aa4a953f694a0b8701bd8c4870b7c155610ee720c9fe339e22857d7a989adf0663e20ad91c2758d74639e55367b770790",
+        "roleId": 2
+    },
+    {
+        "firstName": "test",
+        "lastName": "testing",
+        "email": "test@gmail.com",
+        "password": "7d82a89fd85352178e5b7393e46fe30aa4a953f694a0b8701bd8c4870b7c155610ee720c9fe339e22857d7a989adf0663e20ad91c2758d74639e55367b770790",
+        "roleId": 2
+    }
+]

@@ -1,0 +1,157 @@
+.MovieCard {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 2 / 3;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.MovieCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(100, 255, 218, 0.15);
+}
+
+/* Poster image */
+.MovieCard img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Rating badge */
+.MovieCard__rating {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--accent);
+    color: var(--bg-primary);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+    z-index: 2;
+}
+
+/* Bottom gradient overlay — always visible */
+.MovieCard__overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 60px 16px 16px;
+    background: linear-gradient(to top, rgba(10, 22, 40, 0.95) 0%, rgba(10, 22, 40, 0.6) 50%, transparent 100%);
+    z-index: 1;
+    transition: opacity 0.3s ease;
+}
+
+.MovieCard__title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.3;
+}
+
+.MovieCard__title span {
+    font-weight: 400;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.MovieCard__genre {
+    font-size: 0.8rem;
+    color: var(--accent);
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Hover details panel — slides up */
+.MovieCard__details {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 16px;
+    background: linear-gradient(to top, rgba(10, 22, 40, 0.98) 0%, rgba(10, 22, 40, 0.85) 70%, transparent 100%);
+    z-index: 2;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.MovieCard:hover .MovieCard__details {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.MovieCard:hover .MovieCard__overlay {
+    opacity: 0;
+}
+
+.MovieCard__director {
+    font-size: 0.8rem;
+    color: var(--accent);
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+.MovieCard__description {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Favorite toggle */
+.MovieCard__fav {
+    display: inline-block;
+    margin-top: 12px;
+    margin-right: 8px;
+    padding: 8px 16px;
+    background: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.MovieCard__fav:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.MovieCard__fav--active {
+    background: rgba(100, 255, 218, 0.12);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* CTA Button */
+.MovieCard__cta {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 20px;
+    background: var(--accent);
+    color: var(--bg-primary);
+    border: none;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.MovieCard__cta:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}

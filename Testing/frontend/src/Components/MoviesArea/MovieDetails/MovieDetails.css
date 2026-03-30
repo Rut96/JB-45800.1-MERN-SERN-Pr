@@ -1,0 +1,111 @@
+.MovieDetails {
+    display: flex;
+    gap: 40px;
+    padding: 48px;
+    min-height: 80vh;
+    align-items: flex-start;
+}
+
+.MovieDetails img {
+    width: 350px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+.MovieDetails .info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.MovieDetails h1 {
+    font-size: 2.2rem;
+    color: var(--text-primary);
+}
+
+.MovieDetails .genre {
+    color: var(--accent);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.MovieDetails .director {
+    color: var(--text-muted);
+    font-style: italic;
+    font-size: 1rem;
+}
+
+.MovieDetails .description {
+    color: var(--text-primary);
+    opacity: 0.85;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.MovieDetails .rating {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--accent);
+    color: var(--bg-primary);
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+.MovieDetails .actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.MovieDetails .actions button {
+    padding: 10px 28px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: opacity 0.2s ease;
+}
+
+.MovieDetails .btn-update {
+    background: var(--accent);
+    color: var(--bg-primary);
+}
+
+.MovieDetails .btn-delete {
+    background: transparent;
+    border-color: #ff6b6b;
+    color: #ff6b6b;
+}
+
+.MovieDetails .btn-delete:hover {
+    background: #ff6b6b;
+    color: var(--bg-primary);
+}
+
+.MovieDetails .btn-back {
+    background: transparent;
+    border-color: var(--border);
+    color: var(--text-muted);
+}
+
+.MovieDetails .btn-back:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+@media (max-width: 700px) {
+    .MovieDetails {
+        flex-direction: column;
+        padding: 24px;
+        align-items: center;
+    }
+
+    .MovieDetails img {
+        width: 100%;
+        max-width: 300px;
+    }
+}

@@ -1,0 +1,39 @@
+.UserMenu {
+    margin-left: auto;
+}
+
+.welcome-user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.welcome-user span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.welcome-user a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.welcome-user a:hover {
+    background: var(--accent);
+    color: var(--bg-primary);
+}
+
+.welcome-user a:last-child:nth-child(3) {
+    background: var(--accent);
+    color: var(--bg-primary);
+}
+
+.welcome-user a:last-child:nth-child(3):hover {
+    opacity: 0.85;
+}
